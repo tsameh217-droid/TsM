@@ -14,7 +14,7 @@ function checkPassword() {
         // هز الشاشة لو كلمة السر غلط
         shakeScreen();
         document.getElementById('passwordInput').value = '';
-        alert('ما تخمن صح ياعم صيحي ❤️');
+        alert('ما تخمن صح ياعم صبحي ❤️');
     }
 }
 

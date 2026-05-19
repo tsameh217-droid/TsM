@@ -1,5 +1,5 @@
 // كلمة السر (غيرها للي عايزه)
-const PASSWORD = "12112024" || "123456"; // حط كلمة السر اللي عايزها هنا
+const PASSWORD = "T.s.M" || "123456"; // حط كلمة السر اللي عايزها هنا
 
 function checkPassword() {
     const input = document.getElementById('passwordInput').value;
